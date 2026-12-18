@@ -186,3 +186,13 @@ footer {
   .term { display: block; }
   .term::before { content: none; }
 }
+
+.presentations {
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 0.4em;
+  line-height: 1.5;
+}
+.presentations .label {
+  font-style: italic;
+}
